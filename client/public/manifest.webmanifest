@@ -1,0 +1,16 @@
+{
+  "name": "SkyPulse Live Weather",
+  "short_name": "SkyPulse",
+  "description": "Real-time weather, air quality, live rain radar, and commute advisories.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#0b132b",
+  "theme_color": "#0f294a",
+  "icons": [
+    {
+      "src": "/icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml"
+    }
+  ]
+}
